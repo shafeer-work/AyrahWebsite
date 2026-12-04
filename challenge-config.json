@@ -1,0 +1,60 @@
+{
+  "status": "preview",
+  "participation": "Worldwide",
+  "prize": {
+    "title": "A handmade crochet gift from Loopsy Land",
+    "deliveryArea": "Kerala, India",
+    "deliveryRule": "The physical prize can only be delivered to a valid address within Kerala, India."
+  },
+  "themeIndex": 0,
+  "theme": {
+    "title": "Bobo's Big Adventure",
+    "character": "Bobo",
+    "brief": "Imagine Bobo setting off on a brand-new adventure. Create a drawing, a short story, or a simple craft showing where Bobo goes and what happens next.",
+    "tag": "Preview theme"
+  },
+  "schedule": [
+    {
+      "day": "Monday",
+      "label": "Theme reveal",
+      "detail": "A new creative theme is announced."
+    },
+    {
+      "day": "Tuesday–Friday",
+      "label": "Entry days",
+      "detail": "A parent or guardian submits the child's creation."
+    },
+    {
+      "day": "Saturday",
+      "label": "Judging",
+      "detail": "Entries are reviewed against the published judging criteria."
+    },
+    {
+      "day": "Sunday",
+      "label": "Winner announcement",
+      "detail": "The selected winner is announced on Loopsy Land."
+    }
+  ],
+  "judging": [
+    {
+      "criterion": "Originality",
+      "score": 35,
+      "detail": "A fresh idea or personal approach."
+    },
+    {
+      "criterion": "Theme relevance",
+      "score": 30,
+      "detail": "How clearly the creation connects to the weekly theme."
+    },
+    {
+      "criterion": "Creativity & imagination",
+      "score": 25,
+      "detail": "Inventiveness, storytelling and playful thinking."
+    },
+    {
+      "criterion": "Effort & presentation",
+      "score": 10,
+      "detail": "Care, thought and presentation of the entry."
+    }
+  ]
+}
