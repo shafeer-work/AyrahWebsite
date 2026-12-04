@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7c5ce7">
+<meta name="description" content="Join the Threadberry Weekly Challenge by Loopsy Land. Creative challenges for children and families around the world.">
+<title>Threadberry Weekly Challenge | Loopsy Land</title>
+<style>
+:root{--ink:#3b205d;--pink:#ff4195;--paper:#fffaff;--purple:#8052d9;--muted:#806989;--shadow:0 18px 48px rgba(65,25,100,.13)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff8fd;color:var(--ink);font-family:"Trebuchet MS","Avenir Next",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.announcement{background:linear-gradient(90deg,#ff4195,#9657ec,#35bfe8);color:#fff;text-align:center;padding:9px 12px;font-size:11px;font-weight:950;letter-spacing:.08em}
+header{position:sticky;top:0;z-index:20;background:rgba(255,249,255,.92);backdrop-filter:blur(15px);border-bottom:1px solid #f0d9ed}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:1000;letter-spacing:-1px;color:#61266e;white-space:nowrap}
+.logo{width:40px;height:40px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#ffe45c,#ff8fba);box-shadow:0 5px 0 #e8a3bc;transform:rotate(-7deg);font-size:23px}
+.brand b{color:#ff398f}
+.back-link{border-radius:99px;padding:10px 16px;background:#fff0f7;border:1px solid #f2d5e9;color:#73327b;font-size:13px;font-weight:950}
+.hero{position:relative;overflow:hidden;padding:72px 0 56px;background:radial-gradient(circle at 15% 25%,#ffe5f1 0 10%,transparent 28%),radial-gradient(circle at 88% 20%,#e3ddff 0 9%,transparent 28%),linear-gradient(135deg,#fff2bf,#ffd7eb 52%,#e1dcff)}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px dashed #fff;opacity:.7;border-radius:50%;right:-100px;bottom:-230px}
+.hero-inner{position:relative;z-index:1;text-align:center;max-width:850px;margin:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:#fff;color:#9c3a86;font-size:11px;font-weight:1000;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 5px 15px #713e7513}
+h1{font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-3px;margin:20px 0 14px;color:#542067}
+h1 span{background:linear-gradient(90deg,#ff318b,#ff9048,#8b5be9,#21aede);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto;color:#72557d;font-size:17px;line-height:1.65;font-weight:650}
+.hero-pills{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:23px}
+.pill{padding:9px 13px;border:1px solid #fff;background:#ffffffb8;border-radius:99px;font-size:12px;font-weight:950;color:#674275}
+.section{padding:64px 0}
+.section-head{text-align:center;max-width:690px;margin:0 auto 30px}
+.kicker{color:#e43b8a;font-size:11px;font-weight:1000;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-1.4px;margin:9px 0;color:#51205f}
+.section-head p{margin:0;color:var(--muted);font-weight:600;line-height:1.6}
+.wheel-section{background:linear-gradient(135deg,#fffaff,#f5f0ff)}
+.wheel-layout{display:grid;grid-template-columns:minmax(300px,1fr) minmax(300px,1fr);gap:44px;align-items:center}
+.wheel-panel{background:#fff;border:1px solid #f2dff0;border-radius:30px;padding:28px;box-shadow:var(--shadow);text-align:center}
+.wheel-wrap{width:min(350px,76vw);aspect-ratio:1;margin:13px auto 24px;position:relative}
+.wheel-pointer{position:absolute;z-index:3;left:50%;top:-9px;transform:translateX(-50%);width:0;height:0;border-left:19px solid transparent;border-right:19px solid transparent;border-top:34px solid #4d2b69;filter:drop-shadow(0 4px 3px #45204a30)}
+.wheel{position:absolute;inset:0;border:9px solid #fff;border-radius:50%;background:conic-gradient(#ff73ad 0deg 60deg,#ffd25e 60deg 120deg,#54cfbd 120deg 180deg,#9e82ef 180deg 240deg,#71c8f1 240deg 300deg,#ff9d70 300deg 360deg);box-shadow:0 12px 25px #673d711f,inset 0 0 0 2px #ffffffa8;transition:transform 4.6s cubic-bezier(.12,.72,.12,1)}
+.wheel:before{content:"";position:absolute;inset:35%;border:7px solid #fff;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8c9,#ffc1e0);box-shadow:0 5px 12px #4a285b2b}
+.wheel-label{position:absolute;z-index:2;width:90px;padding:6px 4px;background:#ffffffdb;border:1px solid #fff;border-radius:12px;font-size:9px;line-height:1.2;font-weight:1000;color:#51205f;text-align:center;box-shadow:0 3px 8px #532b6417;pointer-events:none}
+.wheel-label.one{top:19%;right:14%}
+.wheel-label.two{top:46%;right:1%}
+.wheel-label.three{bottom:19%;right:14%}
+.wheel-label.four{bottom:19%;left:14%}
+.wheel-label.five{top:46%;left:1%}
+.wheel-label.six{top:19%;left:14%}
+.wheel-spin{border:0;border-radius:99px;padding:14px 24px;background:linear-gradient(100deg,#ff398f,#ff815e);color:white;font-weight:1000;box-shadow:0 6px 0 #dc367e;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.wheel-spin:hover{transform:translateY(-3px);box-shadow:0 9px 0 #dc367e}
+.wheel-spin:disabled{opacity:.7;cursor:default;transform:none}
+.wheel-note{font-size:12px;line-height:1.55;color:#806989;max-width:390px;margin:14px auto 0}
+.theme-result{display:none;margin-top:19px;padding:18px;border-radius:20px;background:linear-gradient(120deg,#fff2b9,#ffe1f0);border:1px solid #f3d5e9;text-align:left;animation:rise .45s ease both}
+.theme-result.show{display:block}
+.theme-result small{display:block;color:#ad3e82;font-size:10px;font-weight:1000;letter-spacing:.12em;text-transform:uppercase}
+.theme-result h3{margin:6px 0;color:#542067;font-size:23px}
+.theme-result p{margin:0;color:#765b7d;font-size:13px;line-height:1.55}
+.theme-side{padding:10px}
+.theme-side h3{font-size:25px;margin:0 0 10px;color:#5a266e}
+.theme-side p{color:#765b7d;line-height:1.7;font-weight:600}
+.theme-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.theme-chip{display:flex;align-items:center;gap:9px;padding:12px;background:#fff;border:1px solid #f0dced;border-radius:15px;font-size:12px;font-weight:900;color:#684477}
+.theme-chip span{font-size:18px}
+.notice{padding:14px 16px;border-left:4px solid #a27ae9;background:#f2edff;border-radius:0 14px 14px 0;color:#694c80;font-size:12px;line-height:1.6}
+.status-line{display:inline-block;padding:7px 11px;border-radius:99px;background:#fff0d0;color:#8a570c;font-size:10px;font-weight:1000;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info-card{background:#fff;border:1px solid #f0dced;border-radius:22px;padding:22px;box-shadow:0 8px 22px #5a306710}
+.info-icon{width:51px;height:51px;border-radius:16px;background:#fff0f7;display:grid;place-items:center;font-size:25px;margin-bottom:14px}
+.info-card h3{font-size:18px;margin:0 0 7px;color:#5b286e}
+.info-card p{margin:0;color:#806989;font-size:13px;line-height:1.6}
+.schedule{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.day-card{position:relative;background:#fff;border:1px solid #efdeef;border-radius:19px;padding:18px 15px}
+.day{font-size:11px;font-weight:1000;color:#e33c8c;letter-spacing:.08em;text-transform:uppercase}
+.day-card h3{font-size:17px;color:#5b286e;margin:8px 0 5px}
+.day-card p{font-size:12px;line-height:1.55;color:#806989;margin:0}
+.score-layout{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.score-list{display:grid;gap:11px}
+.score-row{background:#fff;border:1px solid #efdeef;border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:5px 14px}
+.score-row strong{font-size:14px;color:#5b286e}
+.score-row b{font-size:15px;color:#e13e8e}
+.score-row span{grid-column:1/-1;color:#806989;font-size:12px;line-height:1.5}
+.score-total{text-align:center;border-radius:25px;padding:34px 22px;background:linear-gradient(135deg,#d9f8ed,#e7ddff,#ffe3ef)}
+.score-total strong{display:block;font-size:64px;line-height:1;color:#5a2a79}
+.score-total span{display:block;color:#755b82;font-size:13px;font-weight:900;margin-top:10px}
+.rules{background:linear-gradient(120deg,#fff0f7,#f4f0ff)}
+.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.rule-card{background:#ffffffd9;border:1px solid #f0dced;border-radius:20px;padding:21px}
+.rule-card h3{margin:0 0 8px;color:#5b286e;font-size:17px}
+.rule-card p{margin:0;color:#806989;font-size:13px;line-height:1.65}
+.faq{display:grid;gap:10px;max-width:850px;margin:auto}
+details{background:#fff;border:1px solid #f0dced;border-radius:16px;padding:15px 18px}
+summary{cursor:pointer;font-weight:950;color:#5b286e}
+details p{margin:10px 0 0;color:#806989;font-size:13px;line-height:1.65}
+.launch-panel{border-radius:28px;padding:34px;background:radial-gradient(circle at 10% 20%,#ffbd54,transparent 28%),radial-gradient(circle at 88% 70%,#4dc9db,transparent 30%),linear-gradient(110deg,#ff3d91,#8b50df);color:#fff;text-align:center;box-shadow:0 18px 40px #7435a52a}
+.launch-panel h2{color:#fff;margin:0 0 10px}
+.launch-panel p{max-width:680px;margin:0 auto 16px;color:#fff2ff;line-height:1.65}
+.launch-panel .smallprint{font-size:11px;opacity:.88;margin-bottom:0}
+footer{padding:23px 0;background:#fff;border-top:1px solid #f0d9ed}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footnote{font-size:12px;color:#8b7291}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;font-weight:900;color:#70447c}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:850px){.wheel-layout,.score-layout{grid-template-columns:1fr}.wheel-panel{max-width:520px;margin:auto;width:100%}.grid-3{grid-template-columns:1fr 1fr}.schedule{grid-template-columns:1fr 1fr}.wheel-section{padding-top:48px}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.nav{height:64px}.brand{font-size:19px}.logo{width:36px;height:36px}.hero{padding:56px 0 42px}h1{font-size:43px;letter-spacing:-2px}.hero p{font-size:15px}.section{padding:48px 0}.wheel-panel{padding:17px 12px;border-radius:23px}.wheel-wrap{width:min(310px,80vw)}.wheel-label{width:77px;font-size:8px}.wheel-label.one{top:19%;right:12%}.wheel-label.two{right:0}.wheel-label.three{bottom:19%;right:12%}.wheel-label.four{bottom:19%;left:12%}.wheel-label.five{left:0}.wheel-label.six{top:19%;left:12%}.theme-list,.grid-3,.schedule,.rules-grid{grid-template-columns:1fr}.launch-panel{padding:27px 18px}.footer-row{justify-content:center;text-align:center}.footer-links{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="announcement">🌈 A LITTLE CREATIVITY GOES A LONG WAY · THREADBERRY GROVE 🌈</div>
+<header><div class="wrap nav">
+<a class="brand" href="index.html" aria-label="Loopsy Land home"><span class="logo">🧶</span><span>Loopsy <b>Land</b></span></a>
+<a class="back-link" href="index.html">← Back to Loopsy Land</a>
+</div></header>
+<main>
+<section class="hero">
+ <div class="wrap hero-inner">
+  <div class="eyebrow">🎨 A creative adventure for children & families</div>
+  <h1>Threadberry <span>Weekly Challenge</span></h1>
+  <p>Make something, tell a story, solve a puzzle or let your imagination run wild. Every week brings a new theme and a chance to win a little handmade crochet magic.</p>
+  <div class="hero-pills"><span class="pill">🌍 Entries welcome worldwide</span><span class="pill">🎁 Physical gift delivery: Kerala only</span><span class="pill">👨‍👩‍👧 Parent or guardian-led</span></div>
+ </div>
+</section>
+
+<section class="section wheel-section" id="theme">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Turn the page on a new adventure</div><h2>Spin to reveal the theme 🎡</h2><p>The wheel reveals the theme chosen by Loopsy Land for the week. Everyone receives the same theme — it does not select the winner.</p></div>
+  <div class="wheel-layout">
+   <div class="wheel-panel">
+    <span class="status-line" id="themeStatus">Preview round · not open for entries</span>
+    <div class="wheel-wrap">
+     <div class="wheel-pointer" aria-hidden="true"></div>
+     <div class="wheel" id="themeWheel" role="img" aria-label="Decorative six-part theme reveal wheel">
+      <span class="wheel-label one">Bobo's Adventure</span><span class="wheel-label two">Ollie's Crazy Design</span><span class="wheel-label three">Coco's Kindness Story</span><span class="wheel-label four">Tilly's Creative Puzzle</span><span class="wheel-label five">Mimi's Art Challenge</span><span class="wheel-label six">Family Craft Day</span>
+     </div>
+    </div>
+    <button class="wheel-spin" id="revealTheme" type="button">Reveal the preview theme ✨</button>
+    <div class="theme-result" id="themeResult" aria-live="polite">
+     <small id="themeResultTag">Theme preview</small><h3 id="themeResultTitle">Bobo's Big Adventure</h3><p id="themeResultBrief">Imagine Bobo setting off on a brand-new adventure.</p>
+    </div>
+    <p class="wheel-note">The wheel is a theme reveal only. It is not a raffle, draw or winner selector.</p>
+   </div>
+   <div class="theme-side">
+    <div class="kicker">A little note before you join</div>
+    <h3>One theme. Many wonderful ideas.</h3>
+    <p>Children and families can take part from anywhere in the world. The weekly activity may invite a drawing, a story, a puzzle or a simple creative project. The theme is set by the Loopsy Land team and shared with everyone.</p>
+    <div class="theme-list">
+     <div class="theme-chip"><span>🐰</span>Bobo's adventure</div><div class="theme-chip"><span>🐙</span>Ollie's design</div>
+     <div class="theme-chip"><span>🧡</span>Coco's kindness</div><div class="theme-chip"><span>🐢</span>Tilly's puzzle</div>
+     <div class="theme-chip"><span>🍄</span>Mimi's art</div><div class="theme-chip"><span>👨‍👩‍👧</span>Family craft</div>
+    </div>
+    <div class="notice"><strong>Preview only:</strong> The first official theme and dates will be announced when the challenge opens. This preview page is not accepting entries yet.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">How each week works</div><h2>Four little steps</h2><p>A simple weekly rhythm keeps the challenge fun, fair and easy for families to follow.</p></div>
+  <div class="schedule" id="scheduleGrid">
+   <article class="day-card"><div class="day">Monday</div><h3>Theme reveal</h3><p>A new creative theme is announced.</p></article>
+   <article class="day-card"><div class="day">Tuesday–Friday</div><h3>Entry days</h3><p>A parent or guardian submits the child's creation.</p></article>
+   <article class="day-card"><div class="day">Saturday</div><h3>Judging</h3><p>Entries are reviewed against the published criteria.</p></article>
+   <article class="day-card"><div class="day">Sunday</div><h3>Winner announcement</h3><p>The selected winner is announced on Loopsy Land.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" style="background:#fffdfd">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">A fair and thoughtful review</div><h2>How entries are judged</h2><p>The weekly gift is awarded for creativity and skill, not by chance, likes or popularity.</p></div>
+  <div class="score-layout">
+   <div class="score-list" id="scoreList">
+    <div class="score-row"><strong>Originality</strong><b>35%</b><span>A fresh idea or personal approach.</span></div>
+    <div class="score-row"><strong>Theme relevance</strong><b>30%</b><span>How clearly the creation connects to the weekly theme.</span></div>
+    <div class="score-row"><strong>Creativity & imagination</strong><b>25%</b><span>Inventiveness, storytelling and playful thinking.</span></div>
+    <div class="score-row"><strong>Effort & presentation</strong><b>10%</b><span>Care, thought and presentation of the entry.</span></div>
+   </div>
+   <div class="score-total"><strong>100%</strong><span>Published judging criteria</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="section rules">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Worldwide participation</div><h2>Good to know before joining</h2><p>These are the key participation and prize-delivery conditions for the planned challenge.</p></div>
+  <div class="rules-grid">
+   <article class="rule-card"><h3>🌍 Open worldwide</h3><p>Entries may come from children and families anywhere in the world, subject to the final official rules and submission process.</p></article>
+   <article class="rule-card"><h3>📍 Prize delivery in Kerala only</h3><p>The physical crochet gift can only be delivered to a valid address within Kerala, India. A participant outside Kerala may enter, but to qualify for the physical prize the winner must be able to arrange delivery to an address in Kerala.</p></article>
+   <article class="rule-card"><h3>👨‍👩‍👧 A parent or guardian submits</h3><p>A parent or legal guardian must manage the entry and all communication. Children should not submit personal contact details directly.</p></article>
+   <article class="rule-card"><h3>🔒 Keep personal details private</h3><p>Do not include a child's full name, date of birth, school, home address, phone number or face photo in an entry. A Kerala delivery address will be requested privately from the selected winner's guardian only.</p></article>
+   <article class="rule-card"><h3>🏅 Judged on the entry</h3><p>Entries are assessed against the published criteria. The theme wheel never chooses a winner; likes, public votes and random selection are not used.</p></article>
+   <article class="rule-card"><h3>📋 Official rules before launch</h3><p>Full terms, dates, eligibility, prize details, judging and privacy information will be published before entries open.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Quick answers</div><h2>Challenge FAQs</h2></div>
+  <div class="faq">
+   <details><summary>Can children outside India take part?</summary><p>Yes. Participation is planned to be open worldwide. However, the physical crochet gift can only be delivered within Kerala, India. A winner must be able to arrange a valid Kerala delivery address to receive the gift.</p></details>
+   <details><summary>Does the spinning wheel choose the winner?</summary><p>No. It only reveals the weekly theme selected by Loopsy Land. The same official theme is shown to everyone. The winner is selected by judging the eligible entries against the published criteria.</p></details>
+   <details><summary>Can my child submit an entry directly?</summary><p>No. A parent or legal guardian must manage the submission and communication. The entry process will be announced when the secure guardian-managed form is ready.</p></details>
+   <details><summary>Can we submit an entry now?</summary><p>Not yet. This is a design preview. Entries are not being collected on this page. Please do not email personal details or children's photographs to submit an entry.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="launch-panel">
+   <h2>Ready to make a little magic? ✨</h2>
+   <p>The challenge is being prepared. The first official theme, dates and secure parent/guardian submission form will be announced here before the first round opens.</p>
+   <p class="smallprint">Worldwide entries · Handmade crochet gift · Physical prize delivery within Kerala, India only</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><a class="brand" href="index.html"><span class="logo">🧶</span><span>Loopsy <b>Land</b></span></a><div class="footnote">Made with ♡, one loop at a time · Threadberry Grove</div><div class="footer-links"><a href="index.html#friends">Our friends</a><a href="index.html#shop">Crochet toys</a><a href="index.html#about">Our story</a></div></div></footer>
+<script>
+const fallbackChallenge = {
+ status:"preview",
+ themeIndex:0,
+ theme:{title:"Bobo's Big Adventure",brief:"Imagine Bobo setting off on a brand-new adventure. Create a drawing, a short story, or a simple craft showing where Bobo goes and what happens next.",tag:"Theme preview"}
+};
+let challenge = fallbackChallenge;
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function setText(selector,value){const node=document.querySelector(selector);if(node&&value!==undefined&&value!==null)node.textContent=String(value)}
+async function loadChallenge(){
+ try{
+  const response=await fetch("./challenge-config.json",{cache:"no-cache"});
+  if(response.ok){const data=await response.json();challenge=Object.assign({},fallbackChallenge,data);challenge.theme=Object.assign({},fallbackChallenge.theme,data.theme||{})}
+ }catch(error){console.info("Showing the built-in challenge preview.",error)}
+ const isOpen=challenge.status==="open";
+ setText("#themeStatus",isOpen?"This week's challenge":"Preview round · not open for entries");
+ setText("#revealTheme",isOpen?"Reveal this week's theme ✨":"Reveal the preview theme ✨");
+ setText("#themeResultTag",challenge.theme.tag|| (isOpen?"This week's theme":"Theme preview"));
+ setText("#themeResultTitle",challenge.theme.title);
+ setText("#themeResultBrief",challenge.theme.brief);
+ setText("#revealTheme",isOpen?"Reveal this week's theme ✨":"Reveal the preview theme ✨");
+ const schedule=document.querySelector("#scheduleGrid");
+ if(schedule&&Array.isArray(challenge.schedule)&&challenge.schedule.length){
+  schedule.innerHTML=challenge.schedule.map(item=>'<article class="day-card"><div class="day">'+safeText(item.day)+'</div><h3>'+safeText(item.label)+'</h3><p>'+safeText(item.detail)+'</p></article>').join("");
+ }
+ const scoreList=document.querySelector("#scoreList");
+ if(scoreList&&Array.isArray(challenge.judging)&&challenge.judging.length){
+  scoreList.innerHTML=challenge.judging.map(item=>'<div class="score-row"><strong>'+safeText(item.criterion)+'</strong><b>'+Number(item.score)+'%</b><span>'+safeText(item.detail)+'</span></div>').join("");
+ }
+}
+function safeText(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]))}
+const spinButton=document.querySelector("#revealTheme");
+spinButton.addEventListener("click",()=>{
+ if(spinButton.disabled)return;
+ spinButton.disabled=true;
+ const wheel=document.querySelector("#themeWheel");
+ const index=Math.max(0,Math.min(5,Number(challenge.themeIndex)||0));
+ const result=document.querySelector("#themeResult");
+ if(reduceMotion){
+  result.classList.add("show");
+  spinButton.textContent="Theme revealed ✓";
+  return;
+ }
+ const turns=6;
+ const destination=turns*360-(index*60+30);
+ wheel.style.transform="rotate("+destination+"deg)";
+ window.setTimeout(()=>{
+  result.classList.add("show");
+  spinButton.textContent="Theme revealed ✓";
+ },4700);
+});
+loadChallenge();
+</script>
+</body>
+</html>
